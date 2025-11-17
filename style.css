@@ -1,0 +1,43 @@
+/* centers everything ans does basic styling */
+body{
+  font-family: Arial;
+  background-color: #f1f1f9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  gap: 1rem;
+}
+
+/* styles the button */
+#button{
+  background-color: #4a90e2;
+  color: #fff;
+}
+
+/* styles the button when hovering over */
+#button:hover{
+  background-color: #3578c8;
+}
+
+/* styles buttons and inputs */
+#inputOne, #inputTwo, #button{
+  padding: 0.6rem 1rem;
+  border: 0.1rem solid #ccc;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+}
+
+/* styles check box size */
+#checkBox{
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+/* styles the output text */
+#output{
+  font-size: 1.1rem;
+  color: #333;
+  min-height: 1.5rem;
+}
